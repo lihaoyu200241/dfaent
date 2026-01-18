@@ -1,41 +1,14 @@
-**2025 VLP Challenge Entry**
+**路径规划算法对比仿真平台**
 
-**Prerequisites**
+**项目介绍**
 
-Step 0. Download and install Miniconda from the official website.
+这是一个基于 Python Tkinter 开发的交互式可视化仿真平台，用于演示与对比多种经典路径规划算法在二维网格环境下的表现。通过直观的图形界面，用户可以观察不同算法（如 A*、Dijkstra、BFS 等）的搜索逻辑与性能差异，支持动态绘制障碍物、随机生成地图，并自动统计各算法的运行时间、遍历节点数、路径长度等关键指标。
 
-Step 1. Create a conda environment and activate it.
+**运行**
 
-`conda create --name openmmlab python=3.8 -y`
-`conda activate openmmlab`
-
-Step 2. Install PyTorch following official instructions, e.g.
-
-On GPU platforms：
-
-`conda install pytorch torchvision -c pytorch`
-
-On CPU platforms:
-
-`conda install pytorch torchvision cpuonly -c pytorch`
-
-**Installation**
-
-Step 0. Install MMCV using MIM.
 
 ```python
 
-pip install -U openmim
-mim install mmengine
-mim install "mmcv>=2.0.0"
-```
+python main.py
 
-Step 1. Install MMSegmentation.
 
-`pip install "mmsegmentation>=1.0.0"`
-
-**run**
-
-You can add the paths of the dataset and model configuration files by yourself.
-
-Run the train.py File
